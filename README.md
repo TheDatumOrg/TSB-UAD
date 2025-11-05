@@ -314,9 +314,10 @@ The scripts to reproduce the critical diagrams and the statistical tests are [he
 We depicts below a code snippet demonstrating how to use one anomaly detector (in this example, IForest).
 
 ```python
-import os
+import math
 import numpy as np
 import pandas as pd
+from sklearn.preprocessing import MinMaxScaler
 from TSB_UAD.models.iforest import IForest
 from TSB_UAD.models.feature import Window
 from TSB_UAD.utils.slidingWindows import find_length
